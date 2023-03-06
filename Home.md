@@ -28,7 +28,9 @@ This should show the user entering an invalid input an error message
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
-If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+If the choices of distance units are 1 to 3 then entering 4 will show error message to the user and a repeated request for a choice.
+![image](https://user-images.githubusercontent.com/76502749/223039718-b5bcaef2-cac8-49cb-811f-4e220928ada2.png)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
