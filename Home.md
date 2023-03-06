@@ -14,11 +14,11 @@ This application will allow the user to insert a number which distance is measur
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
-### Screen Shot 1 
-One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
+### Screen Shot 1 - Normal run
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+
+[![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)](https://github.com/cimem37/Distance_Converter_CO453/issues/2#issue-1610767876)
+
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
