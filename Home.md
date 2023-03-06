@@ -17,7 +17,7 @@ This application will allow the user to insert a number which distance is measur
 ### Screen Shot 1 - Normal run
 
 
-[![Screen Shot](https://github.com/cimem37/Distance_Converter_CO453/issues/2#issue-1610767876)]
+![program run normal]https://github.com/cimem37/Distance_Converter_CO453/issues/2#issue-1610767876
 
 ### Screen Shot 2 
 Entering an invalid distance. 
