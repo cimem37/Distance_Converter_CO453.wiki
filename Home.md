@@ -54,6 +54,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 05 | Metres to Feet | metres = 2023.0 | 6637.13932 | 6637.13932 | Successful - accurate conversion |
 | 06 | Feet to Metres | feet = 2023.0 | 616.6103802684678 | 616.6103802684678 | Successful - accurate conversion |
 
+### Invalid Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
 
 
 ## Evaluation
