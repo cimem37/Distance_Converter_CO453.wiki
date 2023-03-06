@@ -57,15 +57,15 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid input | numerical value = !@-;\" | Error Message & repeat| [ERROR] Invalid input. Please enter a numerical value: | |
-| 02 | Invalid selection | 5 | Error Message & repeat | [ERROR] Invalid selection. Please enter 1, 2, or 3: | |
+| 01 | Invalid input | numerical value = !@-;\" | Error Message & repeat| [ERROR] Invalid input. Please enter a numerical value: | Run properly as should |
+| 02 | Invalid selection | 5 | Error Message & repeat | [ERROR] Invalid selection. Please enter 1, 2, or 3: | Run properly as should |
 
 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: I could have made an GUI
+2. Extension : I could have made the program in to an accessible application with a GUI ( cross platform )
+3. Limitation : I could work on fixing some spelling mistakes / assigned names
+4. Extension : I could have added more units to convert from 
+5. Improvement : I could have made an share option for the result with app verification to show the app calculated it .
