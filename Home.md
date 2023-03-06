@@ -57,9 +57,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid input | numerical value = !@-;\" | Error Message & repeat| [ERROR] Invalid input. Please enter a numerical value: | |
+| 02 | Invalid selection | 5 | Error Message & repeat | [ERROR] Invalid selection. Please enter 1, 2, or 3: | |
+
 
 
 ## Evaluation
