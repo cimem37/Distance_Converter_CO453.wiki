@@ -47,12 +47,12 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2023.0 | 10681440 | 10681440 | |
-| 02 | Feet to Miles | feet = 2023.0 | 0.38314393939393937 | 0.38314393939393937 | |
-| 03 | Miles to Metres | metres = 2023.0 | 3255694.82 | 3255694.82 | |
-| 04 | Metres to Miles | metres = 2023.0 | 1.257037046242559 | 1.257037046242559 | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2023.0 | 10681440 | 10681440 | Successful - accurate conversion |
+| 02 | Feet to Miles | feet = 2023.0 | 0.38314393939393937 | 0.38314393939393937 | Successful - accurate conversion |
+| 03 | Miles to Metres | metres = 2023.0 | 3255694.82 | 3255694.82 | Successful - accurate conversion |
+| 04 | Metres to Miles | metres = 2023.0 | 1.257037046242559 | 1.257037046242559 | Successful - accurate conversion |
+| 05 | Metres to Feet | metres = 2023.0 | 6637.13932 | 6637.13932 | Successful - accurate conversion |
+| 06 | Feet to Metres | feet = 2023.0 | 616.6103802684678 | 616.6103802684678 | Successful - accurate conversion |
 
 
 
