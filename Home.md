@@ -5,9 +5,8 @@ This application will allow the user to insert a number which distance is measur
 
 
 ## UML Design
+
 ### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 
 ![diagram](https://user-images.githubusercontent.com/76502749/223033682-da16343d-4958-4e12-afc8-e296ee855814.png)
 
