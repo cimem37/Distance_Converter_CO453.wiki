@@ -22,7 +22,9 @@ This application will allow the user to insert a number which distance is measur
 
 ### Screen Shot 2 
 Entering an invalid distance. 
-This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
+This should show the user entering an invalid input an error message
+![image](https://user-images.githubusercontent.com/76502749/223038724-3a28c66c-e3fe-4f04-a90c-c2c8115730eb.png)
+
 and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
